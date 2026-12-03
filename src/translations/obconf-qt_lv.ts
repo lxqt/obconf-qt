@@ -451,7 +451,7 @@ D: visur klātesošs (visās darba vietās)</translation>
     <message>
         <location filename="../obconf.ui" line="1013"/>
         <source>The dock is a special container for &quot;dockapps&quot;, or dock applications.  It is not visible on screen until a dockapp is run.  Dockapps can be used to show things like a clock, or to provide you with a system tray.</source>
-        <translation>Doks ir īpašs konteiners doka lietotnēm („dockapps”).  Tas nav redzams ekrānā, kamēr nav palaista kāda doka lietotne.  Doka lietotnes var izmantot, piemēram, pulksteņa rādīšanai vai sistēmas teknei.</translation>
+        <translation>Doks ir īpašs konteiners doka lietotnēm („dockapps”).  Tas nav redzams ekrānā, kamēr nav palaista kāda doka lietotne.  Doka lietotnes var izmantot, piemēram, pulksteņa rādīšanai vai sistēmas ikonu joslai.</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="1029"/>
@@ -677,8 +677,8 @@ Tika ziņots par šīm kļūdām:
 Please ensure that &quot;%2&quot; is writable and that the file is a valid Openbox theme archive.
 The following errors were reported:
 %3</source>
-        <translation>Neizdevās atspiest failu „%1”.
-Lūdzu, pārliecinieties, ka „%2” ir rakstāms un fails ir derīgs Openbox motīva arhīvs.
+        <translation>Neizdevās atspiest datni „%1”.
+Lūdzu, pārliecinieties, ka „%2” ir rakstāms un datne ir derīga Openbox motīva arhīvs.
 Tika ziņots par šīm kļūdām:
 %3</translation>
     </message>
@@ -706,7 +706,7 @@ Autortiesības (c) 2013        Hong Jen Yee (PCMan)
 
 Šai programmai NAV NEKĀDAS GARANTIJAS.
 Šī ir brīvā programmatūra, un jūs to drīkstat izplatīt
-noteiktos apstākļos. Sīkāk skatiet failu COPYING.
+noteiktos apstākļos. Sīkāk skatiet datņu COPYING.
 
 </translation>
     </message>
@@ -728,7 +728,7 @@ Opcijas:
   --version             Parādīt versiju un iziet
   --install ARHĪVS.obt  Instalēt norādīto motīva arhīvu un to atlasīt
   --archive MOTĪVS      Izveidot motīva arhīvu no norādītās motīva mapes
-  --config-file FAILS   Norādīt izmantojamā konfigurācijas faila ceļu
+  --config-file DATNE   Norādīt izmantojamās konfigurācijas datnes ceļu
 </translation>
     </message>
     <message>
@@ -780,7 +780,7 @@ Opcijas:
         <source>Error while parsing the Openbox configuration file.  Your configuration file is not valid XML.
 
 Message: %1</source>
-        <translation>Kļūda, parsējot Openbox konfigurācijas failu.  Jūsu konfigurācijas fails nav derīgs XML.
+        <translation>Kļūda, parsējot Openbox konfigurācijas datni.  Jūsu konfigurācijas datne nav derīga XML.
 
 Ziņojums: %1</translation>
     </message>
