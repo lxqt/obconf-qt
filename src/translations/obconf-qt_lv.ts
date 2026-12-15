@@ -11,7 +11,7 @@
     <message>
         <location filename="../fontbutton.cpp" line="50"/>
         <source>Italic</source>
-        <translation>Kursīvs</translation>
+        <translation>Slīpraksts</translation>
     </message>
 </context>
 <context>
