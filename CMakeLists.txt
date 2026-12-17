@@ -38,6 +38,10 @@ pkg_check_modules(OPENBOX REQUIRED
   obt-3.5
 )
 
+# CMAKE_AUTOUIC is set to ON in lxqt2-build-tools
+# Here we need custom uic handling.
+set(CMAKE_AUTOUIC OFF)
+
 message(STATUS "Building with Qt${Qt6Core_VERSION}")
 
 
