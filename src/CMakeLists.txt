@@ -1,7 +1,6 @@
 include_directories(
   ${GLIB_INCLUDE_DIRS}
   ${OPENBOX_INCLUDE_DIRS}
-  ${CMAKE_CURRENT_BINARY_DIR}
 )
 
 set(obconf-qt_SRCS

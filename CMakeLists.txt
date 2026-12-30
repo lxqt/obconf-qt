@@ -10,7 +10,6 @@ find_program(SED_PROGRAM sed)
 
 include(GNUInstallDirs)
 
-
 # Minimum Versions
 set(GLIB_MINIMUM_VERSION "2.50.0")
 set(LXQTBT_MINIMUM_VERSION "2.4.0")
@@ -22,13 +21,14 @@ set(OBCONFQT_PATCH_VERSION 6)
 set(OBCONFQT_VERSION ${OBCONFQT_MAJOR_VERSION}.${OBCONFQT_MINOR_VERSION}.${OBCONFQT_PATCH_VERSION})
 add_definitions("-DOBCONFQT_VERSION=\"${OBCONFQT_VERSION}\"")
 
-set(CMAKE_POSITION_INDEPENDENT_CODE ON)
-set(CMAKE_AUTOMOC ON)
+find_package(lxqt2-build-tools ${LXQTBT_MINIMUM_VERSION} REQUIRED)
+include(LXQtPreventInSourceBuilds)
+include(LXQtTranslateTs)
+include(LXQtTranslateDesktop)
+include(LXQtCompilerSettings NO_POLICY_SCOPE)
 
 find_package(Qt6Widgets ${QT_MINIMUM_VERSION} REQUIRED)
 find_package(Qt6LinguistTools ${QT_MINIMUM_VERSION} REQUIRED)
-
-find_package(lxqt2-build-tools ${LXQTBT_MINIMUM_VERSION} REQUIRED)
 
 find_package(GLIB ${GLIB_MINIMUM_VERSION} REQUIRED)
 
@@ -38,12 +38,12 @@ pkg_check_modules(OPENBOX REQUIRED
   obt-3.5
 )
 
+# CMAKE_AUTOUIC is set to ON in lxqt2-build-tools
+# Here we need custom uic handling.
+set(CMAKE_AUTOUIC OFF)
+
 message(STATUS "Building with Qt${Qt6Core_VERSION}")
 
-include(LXQtPreventInSourceBuilds)
-include(LXQtTranslateTs)
-include(LXQtTranslateDesktop)
-include(LXQtCompilerSettings NO_POLICY_SCOPE)
 
 # add src subdirectory
 add_subdirectory(src)
