@@ -19,7 +19,7 @@
     <message>
         <location filename="../obconf.ui" line="14"/>
         <source>Window Manager Preferences</source>
-        <translation>Терезелер басқарушысының баптаулары</translation>
+        <translation>Терезе басқарушысының баптаулары</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="26"/>
@@ -60,7 +60,7 @@
     <message>
         <location filename="../obconf.ui" line="61"/>
         <source>Margins</source>
-        <translation>Шеттер</translation>
+        <translation>Шегіністер</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="66"/>
@@ -80,12 +80,12 @@
     <message>
         <location filename="../obconf.ui" line="108"/>
         <source>&amp;Windows retain a border when undecorated</source>
-        <translation>&amp;Терезелер безендірілмеген кезде жиекті сақтайды</translation>
+        <translation>Безендірілмеген &amp;терезелердің жиектерін сақтау</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="115"/>
         <source>A&amp;nimate iconify and restore</source>
-        <translation>Таңбашаға жинауды және қалпына келтіруді а&amp;нимациялау</translation>
+        <translation>Терезені қайыруды және қалпына келтіруді а&amp;нимациялау</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="125"/>
@@ -107,12 +107,12 @@ C: Close
 S: Shade (Roll up)
 D: Omnipresent (On all desktops)</source>
         <translation>N: Терезе таңбашасы
-L: Терезе белгісі (Атауы)
-I: Таңбашаға жинау (Қайыру)
-M: Жазық қылу
+L: Терезе белгісі (атауы)
+I: Таңбашаға жинау (қайыру)
+M: Жаю
 C: Жабу
-S: Көлеңкелеу (Жинау)
-D: Барлық жерде (Барлық жұмыс үстелдерінде)</translation>
+S: Терезені атау жолағына жинау
+D: Барлық жұмыс үстелінде көрсету</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="219"/>
@@ -127,7 +127,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="239"/>
         <source>Menu &amp;header: </source>
-        <translation>Мәзір &amp;тақырыптамасы: </translation>
+        <translation>Мәзір &amp;тақырыбы: </translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="249"/>
@@ -137,17 +137,17 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="259"/>
         <source>Active &amp;On-screen display: </source>
-        <translation>Белсенді &amp;экрандық дисплей: </translation>
+        <translation>Белсенді &amp;экрандық индикатор: </translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="269"/>
         <source>Inactive O&amp;n-screen display: </source>
-        <translation>Белсенді емес э&amp;крандық дисплей: </translation>
+        <translation>Белсенді емес э&amp;крандық индикатор: </translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="283"/>
         <source>Focus &amp;new windows when they appear</source>
-        <translation>&amp;Жаңа терезелер пайда болғанда оларға фокусты орнату</translation>
+        <translation>&amp;Жаңа терезелер пайда болғанда оларға фокус беру</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="290"/>
@@ -157,17 +157,17 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="297"/>
         <source>&amp;Center new windows when they are placed</source>
-        <translation>Жаңа терезелер орналастырылғанда оларды &amp;орталау</translation>
+        <translation>Жаңа терезелерді &amp;ортаға орналастыру</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="306"/>
         <source>Prefer to place new windows &amp;on:</source>
-        <translation>Жаңа терезелерді мына &amp;жерге орналастыру:</translation>
+        <translation>Жаңа терезелер орналастырылатын &amp;монитор:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="317"/>
         <source>All monitors</source>
-        <translation>Барлық мониторлар</translation>
+        <translation>Барлық монитор</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="322"/>
@@ -177,7 +177,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="327"/>
         <source>The monitor with the mouse</source>
-        <translation>Тышқан орналасқан монитор</translation>
+        <translation>Курсор тұрған монитор</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="332"/>
@@ -192,7 +192,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="348"/>
         <source>The primary monitor is where Openbox will place dialogs, such as the one used for cycling windows.</source>
-        <translation>Негізгі монитор - бұл Openbox сұхбат терезелерін (мысалы, терезелер арасында ауысу үшін қолданылатын терезе) орналастыратын жер.</translation>
+        <translation>Openbox диалог терезелерін негізгі мониторда көрсетеді. Мысалы, терезелерді ауыстыру диалогын осы мониторда ашады.</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="358"/>
@@ -212,7 +212,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="379"/>
         <source>Monitor With Mouse Pointer</source>
-        <translation>Тышқан меңзері бар монитор</translation>
+        <translation>Курсор тұрған монитор</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="387"/>
@@ -227,27 +227,27 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="433"/>
         <source>Update the window contents while &amp;resizing</source>
-        <translation>Өлшемін өзгерткен кезде &amp;терезе мазмұнын жаңарту</translation>
+        <translation>Өлшемін өзгерткенде &amp;терезе мазмұнын жаңарту</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="440"/>
         <source>Drag &amp;threshold distance:</source>
-        <translation>Сүйреп апарудың &amp;табалдырық қашықтығы:</translation>
+        <translation>Сүйреуді бастау қа&amp;шықтығы:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="460"/>
         <source>Amount of resistance against other &amp;windows:</source>
-        <translation>Басқа &amp;терезелерге қарсы кедергі мөлшері:</translation>
+        <translation>Басқа &amp;терезелердің жиектеріндегі кедергі:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="480"/>
         <source>Amount of resistance against screen &amp;edges:</source>
-        <translation>Экран &amp;жиектеріне қарсы кедергі мөлшері:</translation>
+        <translation>Экран &amp;жиектеріндегі кедергі:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="500"/>
         <source>&amp;Amount of time to wait before switching:</source>
-        <translation>Ауысу алдында күтетін &amp;уақыт мөлшері:</translation>
+        <translation>Ауысу алдындағы &amp;кідіріс:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="520"/>
@@ -257,13 +257,13 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="530"/>
         <source>Information Dialog</source>
-        <translation>Ақпараттық сұхбат терезесі</translation>
+        <translation>Ақпараттық диалог</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="537"/>
         <location filename="../obconf.ui" line="566"/>
         <source>Centered</source>
-        <translation>Ортасына қарай</translation>
+        <translation>Ортада</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="542"/>
@@ -293,7 +293,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="584"/>
         <source>Information dialog&apos;s &amp;position:</source>
-        <translation>Ақпараттық сұхбат терезесінің &amp;орны:</translation>
+        <translation>Ақпараттық диалогтың &amp;орны:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="594"/>
@@ -303,7 +303,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="604"/>
         <source>Show &amp;information dialog:</source>
-        <translation>Ақпараттық &amp;сұхбат терезесін көрсету:</translation>
+        <translation>Ақпараттық &amp;диалогты көрсету:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="629"/>
@@ -323,7 +323,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="648"/>
         <source>Centered on the window</source>
-        <translation>Терезе бойынша ортаға келтірілген</translation>
+        <translation>Терезенің ортасында</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="653"/>
@@ -333,7 +333,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="658"/>
         <source>Fixed position on screen</source>
-        <translation>Экрандағы бекітілген орны</translation>
+        <translation>Экранда бекітілген орында</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="689"/>
@@ -343,7 +343,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="698"/>
         <source>Focus windows when the mouse pointer moves over them</source>
-        <translation>Тышқан көрсеткіші үстіне келгенде терезелерге фокус беру</translation>
+        <translation>Курсор келген терезеге фокус беру</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="710"/>
@@ -353,17 +353,17 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="730"/>
         <source>Move focus under the mouse when &amp;switching desktops</source>
-        <translation>Жұмыс үстелдерін &amp;ауыстырғанда фокусты тышқан астына жылжыту</translation>
+        <translation>Жұмыс үстелін &amp;ауыстырғанда курсор астындағы терезеге фокус беру</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="737"/>
         <source>Move focus &amp;under the mouse when the mouse is not moving</source>
-        <translation>Тышқан қозғалмаған кезде фокусты тышқан &amp;астына жылжыту</translation>
+        <translation>Тышқан қозғалмаса да, &amp;курсор астындағы терезеге фокус беру</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="744"/>
         <source>&amp;Raise windows when the mouse pointer moves over them</source>
-        <translation>Тышқан көрсеткіші үстіне келгенде терезелерді &amp;алға шығару</translation>
+        <translation>Курсор келген терезені &amp;алға шығару</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="756"/>
@@ -378,17 +378,17 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="773"/>
         <source>Maximizes the window</source>
-        <translation>Терезені жаймалау</translation>
+        <translation>Терезені жаю</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="778"/>
         <source>Shades the window</source>
-        <translation>Терезені көлеңкелеу</translation>
+        <translation>Терезені атау жолағына жинау</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="786"/>
         <source>Double click ti&amp;me:</source>
-        <translation>Екі рет шерту &amp;уақыты:</translation>
+        <translation>Қос шерту &amp;аралығы:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="826"/>
@@ -398,7 +398,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="833"/>
         <source>&amp;Amount of time to show the notification for:</source>
-        <translation>Хабарламаны көрсету &amp;уақытының мөлшері:</translation>
+        <translation>Хабарламаның көрсетілу ұ&amp;зақтығы:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="856"/>
@@ -413,12 +413,12 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="893"/>
         <source>Desktop Margins</source>
-        <translation>Жұмыс үстелінің шет өрістері</translation>
+        <translation>Жұмыс үстелінің шегіністері</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="899"/>
         <source>Desktop margins are reserved areas on the edge of your screen.  New windows will not be placed within a margin, and maximized windows will not cover them.</source>
-        <translation>Жұмыс үстелінің шет өрістері - бұл экран шетіндегі сақталған аймақтар.  Жаңа терезелер шет өрістерге орналастырылмайды және жайылған терезелер оларды жаппайды.</translation>
+        <translation>Жұмыс үстелінің шегіністері — экран жиектерінде арнайы бөлінген аймақтар. Жаңа терезелер бұл аймақтарға орналаспайды, ал жайылған терезелер оларды жаппайды.</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="909"/>
@@ -436,7 +436,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="930"/>
         <source>Top:</source>
-        <translation>Жоғары:</translation>
+        <translation>Жоғарғы жақ:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="951"/>
@@ -446,12 +446,12 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="972"/>
         <source>Bottom:</source>
-        <translation>Төмен:</translation>
+        <translation>Төменгі жақ:</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="1013"/>
         <source>The dock is a special container for &quot;dockapps&quot;, or dock applications.  It is not visible on screen until a dockapp is run.  Dockapps can be used to show things like a clock, or to provide you with a system tray.</source>
-        <translation>Док - бұл «dockapps» немесе док қолданбаларына арналған арнайы контейнер. Ол док қолданбасы іске қосылмайынша экранда көрінбейді. Док қолданбаларын сағат сияқты нәрселерді көрсету немесе жүйелік науамен қамтамасыз ету үшін пайдалануға болады.</translation>
+        <translation>Док — док қолданбаларына («dockapps») арналған арнайы контейнер. Док қолданбасы іске қосылғанда ғана ол экранда көрінеді. Док қолданбалары, мысалы, сағатты немесе жүйелік трейді көрсете алады.</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="1029"/>
@@ -541,7 +541,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="1187"/>
         <source>Stacking</source>
-        <translation>Жинақтау</translation>
+        <translation>Терезелердің қабаттасуы</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="1193"/>
@@ -576,12 +576,12 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../obconf.ui" line="1263"/>
         <source>&amp;Hide off screen</source>
-        <translation>Экран сыртына жас&amp;ыру</translation>
+        <translation>&amp;Экран шетінен тыс жасыру</translation>
     </message>
     <message>
         <location filename="../obconf.ui" line="1294"/>
         <source>About</source>
-        <translation>Осы туралы</translation>
+        <translation>Бағдарлама туралы</translation>
     </message>
 </context>
 <context>
@@ -589,7 +589,7 @@ D: Барлық жерде (Барлық жұмыс үстелдерінде)</t
     <message>
         <location filename="../theme.cpp" line="152"/>
         <source>Choose an Openbox theme</source>
-        <translation>Openbox темасын таңдаңыз</translation>
+        <translation>Openbox темасын таңдау</translation>
     </message>
     <message>
         <location filename="../desktops.cpp" line="67"/>
@@ -639,37 +639,37 @@ Copyright (c) 2014-2015
     <message>
         <location filename="../archive.cpp" line="26"/>
         <source>&quot;%1&quot; was installed to %2</source>
-        <translation>&quot;%1&quot; %2 ішіне орнатылды</translation>
+        <translation>«%1» %2 ішіне орнатылды</translation>
     </message>
     <message>
         <location filename="../archive.cpp" line="53"/>
         <source>&quot;%1&quot; was successfully created</source>
-        <translation>&quot;%1&quot; сәтті жасалды</translation>
+        <translation>«%1» сәтті жасалды</translation>
     </message>
     <message>
         <location filename="../archive.cpp" line="89"/>
         <source>Unable to create the theme archive &quot;%1&quot;.
 The following errors were reported:
 %2</source>
-        <translation>&quot;%1&quot; тема архивін жасау мүмкін емес.
-Келесі қателер туралы хабарланды:
+        <translation>«%1» тема архивін жасау мүмкін емес.
+Тіркелген қателер:
 %2</translation>
     </message>
     <message>
         <location filename="../archive.cpp" line="95"/>
         <location filename="../archive.cpp" line="180"/>
         <source>Unable to run the &quot;tar&quot; command: %1</source>
-        <translation>&quot;tar&quot; командасын орындау мүмкін емес: %1</translation>
+        <translation>«tar» командасын орындау мүмкін емес: %1</translation>
     </message>
     <message>
         <location filename="../archive.cpp" line="115"/>
         <source>Unable to create directory &quot;%1&quot;: %2</source>
-        <translation>&quot;%1&quot; бумасын жасау мүмкін емес: %2</translation>
+        <translation>«%1» бумасын жасау мүмкін емес: %2</translation>
     </message>
     <message>
         <location filename="../archive.cpp" line="138"/>
         <source>&quot;%1&quot; does not appear to be a valid Openbox theme directory</source>
-        <translation>&quot;%1&quot; жарамды Openbox тема бумасы емес сияқты</translation>
+        <translation>«%1» бумасы жарамды Openbox тема бумасы емес сияқты</translation>
     </message>
     <message>
         <location filename="../archive.cpp" line="187"/>
@@ -677,9 +677,9 @@ The following errors were reported:
 Please ensure that &quot;%2&quot; is writable and that the file is a valid Openbox theme archive.
 The following errors were reported:
 %3</source>
-        <translation>&quot;%1&quot; файлын тарқату мүмкін емес.
-&quot;%2&quot; жазуға болатынына және файл жарамды Openbox тема архиві екеніне көз жеткізіңіз.
-Келесі қателер туралы хабарланды:
+        <translation>«%1» файлын архивтен шығару мүмкін емес.
+«%2» бумасына жазуға болатынын және файл жарамды Openbox тема архиві екенін тексеріңіз.
+Тіркелген қателер:
 %3</translation>
     </message>
     <message>
@@ -704,9 +704,10 @@ Copyright (c) 2003        Tim Riley
 Copyright (c) 2007        Javeed Shaikh
 Copyright (c) 2013        Hong Jen Yee (PCMan)
 
-Бұл бағдарлама ешқандай кепілдіксіз беріледі.
+Бұл бағдарлама ЕШҚАНДАЙ КЕПІЛДІКСІЗ беріледі.
 Бұл еркін бағдарламалық қамтама, оны белгілі бір шарттармен
 қайта таратуға болады. Мәліметтерді COPYING файлынан қараңыз.
+
 </translation>
     </message>
     <message>
@@ -760,7 +761,7 @@ Options:
         <location filename="../obconf-qt.cpp" line="207"/>
         <source>ObConf-Qt is unsupported under Wayland.
 </source>
-        <translation>ObConf-Qt бағдарламасына Wayland ортасында қолдау көрсетілмейді.
+        <translation>Wayland ортасы ObConf-Qt қолданбасын қолдамайды.
 </translation>
     </message>
     <message>
@@ -772,14 +773,14 @@ Options:
     <message>
         <location filename="../obconf-qt.cpp" line="242"/>
         <source>Failed to load an rc.xml. You have probably failed to install Openbox properly.</source>
-        <translation>rc.xml файлын жүктеу сәтсіз аяқталды. Мүмкін, Openbox бағдарламасын дұрыс орнатпаған боларсыз.</translation>
+        <translation>rc.xml файлын жүктеу сәтсіз аяқталды. Openbox дұрыс орнатылмаған болуы мүмкін.</translation>
     </message>
     <message>
         <location filename="../obconf-qt.cpp" line="254"/>
         <source>Error while parsing the Openbox configuration file.  Your configuration file is not valid XML.
 
 Message: %1</source>
-        <translation>Openbox баптаулар файлын талдау кезінде қате орын алды.  Баптаулар файлыңыз жарамды XML емес.
+        <translation>Openbox баптаулар файлын талдау кезінде қате шықты. Файлдың XML пішімі жарамсыз.
 
 Хабарлама: %1</translation>
     </message>
